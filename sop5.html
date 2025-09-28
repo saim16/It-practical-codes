@@ -1,0 +1,31 @@
+<html>
+<head>
+    <title>SOP 5 - C046</title>
+
+    <script>
+        function ctof() {
+            var c = parseFloat(f1.t1.value);
+            var f= (c) * (9 / 5) + 32;
+
+            f1.t2.value = f;
+        }
+         function ftoc() {
+            var f = parseFloat(f1.t3.value);
+            var c= (f - 32) * (5 /9);
+
+            f1.t4.value = c;
+        }
+
+    </script>
+</head>
+<body>
+
+    <form name="f1">
+        <input type="text" name="t1" onKeyUp="ctof()"> Celcius = <input type="text" name="t2" readonly> Farenheit
+        <br>
+        <br>
+        <input type="text" name="t3" onKeyUp="ftoc()"> Farenheit = <input type="text" name="t4" readonly> Celcius
+    </form>
+
+</body>
+</html>

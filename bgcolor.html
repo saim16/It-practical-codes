@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<title> Click BG - C046 </title>
+<script type="text/Javascript">
+
+function f1() {
+	window.document.body.style.backgroundColor = "blue";
+	window.setTimeout(f2, 2000);
+}
+function f2() {
+	window.document.body.style.backgroundColor = "red";
+	window.setTimeout(f3, 2000);
+}
+function f3() {
+	window.document.body.style.backgroundColor = "green";
+	window.setTimeout(f4, 2000);
+}
+function f4() {
+	window.document.body.style.backgroundColor = "pink";
+	window.setTimeout(f5, 2000);
+}
+function f5() {
+	window.document.body.style.backgroundColor = "purple";
+	window.setTimeout(f6, 2000);
+}
+function f6() {
+	window.document.body.style.backgroundColor = "gold";
+	window.setTimeout(f7, 2000);
+}
+function f7() {
+	window.document.body.style.backgroundColor = "cyan";
+	window.setTimeout(f1, 2000);
+}
+
+</script>
+</head>
+
+<body onLoad="f1()">
+
+<button onMouseOver="f1()"> CLICK ME </button>
+
+</body>
+</html>
+
+
